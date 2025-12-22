@@ -1,0 +1,280 @@
+*{
+margin:0px;
+padding: 0px;
+box-sizing: border-box;
+}
+/* body{
+     overflow-x: hidden; 
+   
+} */
+.first{
+    display: flex;
+    width: 100vw;
+    height: 100px;
+    background-color: rgb(248, 247, 247);
+    /* flex-wrap: wrap; */
+}
+
+
+.nav{
+    width:100vw;
+    height:60px;
+    background-color:rgb(244,180,0);
+    display: flex;
+    justify-items: center; 
+    align-items: center;
+    justify-content: center;
+
+}
+.two a{
+    text-decoration: none;
+    color: #aaa;
+
+}
+ #tamil{
+    /* position: absolute;
+    top: 30px;
+    left: 80px; */
+    margin-top: 10px;
+    margin-left: 60px;
+    width:80px;
+    height:80px;
+
+}
+.two{
+
+    width:70%;
+    height: 70px;
+    /* background-color: #aaa; */
+    display: flex;
+    justify-items: center; 
+    align-items: center;
+    justify-content: center;
+    gap:3px;
+    margin: auto;
+    flex-wrap: wrap;
+    margin-left:70px;
+    color: #aaa;
+}
+.two1{
+    width:190px;
+    height: 15px;
+    /* background-color: palevioletred; */
+    font-size: 23px;
+} 
+.small1{
+    /* text-decoration: underline; */
+    width: 80px;
+    /* color: black; */
+}
+.small4{
+    width: 120px;
+}
+ .small3{
+  width: 160px; 
+} 
+.small6{
+    width: 120px;
+    color: black;
+    text-decoration: underline;
+}
+.three{
+    display: flex;
+    margin-top: 40px;
+    margin-right:60px;
+}
+#ramya{
+    /* margin-top: 40px;
+    margin-right: 110px; */
+    width:60px;
+    height:15px;
+    font-size: 30px;
+}
+#ramyaa{
+    /* margin-top: 40px;
+    margin-right:50px; */
+    width:60px; 
+    height:15px;
+    font-size: 30px;
+}
+.two1:hover{
+    text-decoration: underline;
+    color: black;
+    cursor: pointer;
+}
+#tamil:hover{
+    cursor: pointer;
+}
+#ramya:hover{
+    cursor: pointer;
+    position:relative; 
+    bottom: 5px;
+}
+#ramyaa:hover{
+    cursor: pointer;
+    position:relative; 
+    bottom: 5px;
+}
+#ramyaa{
+    margin-left:60px;
+}
+#shiva{
+    width:100vw
+}
+#shivaa{
+    width: 100vw;
+}
+.contact{
+    padding-top: 50px;
+    width: 50%;
+    /* height: 200px; */
+    margin: auto;
+    /* background-color: aqua; */
+}
+.contact h1{
+    display: flex;
+    justify-content: center;
+    font-size: 65px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:bolder;
+}
+.contact p{
+    font-size:25px;
+}
+footer{
+    width:100vw;
+    /* height:990px; */
+    background-color: rgb(2, 2, 20);
+    position: absolute;
+    left:-20px;
+     background: #0f0f14;
+  color: #fff;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  flex-wrap: wrap ;
+
+} 
+
+  
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex:300px;
+  padding-top:40px ;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #fff;
+  font-family:'nunito',sans-serif ;
+}
+.social-icons{
+    font-size: 28px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 8px 0;
+}
+
+.footer-section ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 20px;
+  line-height: 55px;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+}
+
+.social-icons a img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.footer-section p {
+  color: #ccc;
+  line-height:40px;
+  font-size: 22px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 120px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  color: #aaa;
+}
+.bottom img{
+    width: 40px;
+    height: 30px;
+    border-radius: 4px;
+}
+#apple{
+    width:33px;
+    height:20px;
+    margin-bottom: 6px;
+}
+.content{
+    display: flex;
+    gap: 50px;
+
+}
+/* .footer-icon{
+    position: absolute;
+    left:1510px;
+} */
+footer:hover{
+    cursor: pointer;
+}
+.content li:hover{
+    text-decoration: underline;
+}
+.footer-section li:hover{
+    text-decoration: underline;
+}
+@media (max-width: 992px) {
+  body {
+    overflow-x: hidden;
+  }
+  .first {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  #tamil {
+    margin: 10px auto;
+    display: block;
+  }
+
+  .two {
+   display: none;
+  }
+
+  .two1 {
+    width: auto;
+    font-size: 18px;
+  }
+
+  .three {
+    padding-left: 585px;
+  }
+
+  #ramyaa {
+    margin-left: 20px;
+  }
+}
